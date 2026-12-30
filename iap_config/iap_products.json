@@ -1,0 +1,63 @@
+{
+  "app": "EchoCabin",
+  "package": "com.EchoCabinMNG.EchoCabin",
+  "remoteConfig": "https://api2.blwsmartware.net/N342.json",
+  "products": [
+    {
+      "productId": "ec_pack_1",
+      "type": "consumable",
+      "coins": 50
+    },
+    {
+      "productId": "ec_pack_2",
+      "type": "consumable",
+      "coins": 100
+    },
+    {
+      "productId": "ec_pack_3",
+      "type": "consumable",
+      "coins": 200
+    },
+    {
+      "productId": "ec_pack_4",
+      "type": "consumable",
+      "coins": 350
+    },
+    {
+      "productId": "ec_pack_5",
+      "type": "consumable",
+      "coins": 500
+    },
+    {
+      "productId": "ec_pack_6",
+      "type": "consumable",
+      "coins": 750
+    },
+    {
+      "productId": "ec_pack_7",
+      "type": "consumable",
+      "coins": 1000
+    },
+    {
+      "productId": "ec_pack_8",
+      "type": "consumable",
+      "coins": 1500
+    },
+    {
+      "productId": "ec_pack_9",
+      "type": "consumable",
+      "coins": 2200
+    },
+    {
+      "productId": "ec_pack_10",
+      "type": "consumable",
+      "coins": 3000
+    },
+    {
+      "productId": "ec_firefly",
+      "type": "non-consumable",
+      "title": "Firefly",
+      "enabled": true
+    }
+  ]
+}
